@@ -1,0 +1,38 @@
+.buttons__button {
+    border: none;
+    background-color: white;
+    font-size: 16px;
+    color: teal;
+    transition: background-color 3s linear, color 0.1s linear;
+}
+
+.buttons__button:hover {
+    color: rgb(4, 186, 186);
+}
+
+.section__button--completeAllTasks {
+    margin-right: 20px;
+}
+
+.buttons__button:disabled {
+    color: grey;
+}
+
+@media(max-width: 767px) {
+    .section__button--completeAllTasks {
+    margin-right: 0px;
+    margin-bottom: 20px;
+}
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 135px 140px;
+}
+
+@media(max-width: 767px) {
+    .buttons {
+    display: grid;
+    grid-template-columns:  135px 140px;
+}
+}
